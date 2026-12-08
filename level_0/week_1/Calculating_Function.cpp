@@ -7,13 +7,15 @@ int main()
     long long n,f;
     cin >> n;
     f = 0;
-        if(n % 2 != 0)
+    for(long long i = 1; i <= n; i++)
+    {
+        if(i % 2 != 0)
         {
-            f = -(n + 1) / 2;
+            f = f-i;
         }else
         {
-            f = n / 2;
+            f = f+i;
         }
-
+    }
     cout << f << endl;
 }
