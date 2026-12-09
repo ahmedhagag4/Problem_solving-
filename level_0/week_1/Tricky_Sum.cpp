@@ -4,31 +4,17 @@ using namespace std;
 //branch
 int main()
 {
-    long long t,n,test;
-    long long nt=0;
+    long long t,n;
+    long long sum=0;
     cin>>t;
     for(long long i=1;i<=t;i++){
         cin>>n;
-        for(long long j=1;j<=n;j++){
-            if(j==1){
-                nt=nt-j;
-            }else if(j % 2 == 0){
-                test=j;
-                for(long long k=1;test!=1;k++){
-                    test=test/2;
-                    if(test % 2 != 0)
-                    break;                    
-                }
-                if(test == 1){
-                    nt= nt-j;
-                }else{
-                    nt= nt+j;
-                }
-            }else{
-                nt= nt+j;
-            }
+        sum=n*(n+1)/2;
+        for(long long p=1;p<=n;p*=2){
+            sum-=p*2;
         }
-        cout<<nt<<endl;
-        nt = 0;
+        cout<<sum<<endl;
+        sum = 0;
     }
+
 }
