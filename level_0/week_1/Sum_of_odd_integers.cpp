@@ -3,18 +3,14 @@
 using namespace std;
 int main()
 {
-    long long t,n,k,holder;
+    long long t,n,k;
     cin>>t;
     for(long long i=1;i<=t;i++){
         cin>>n>>k;
-        holder=k;
-        while(holder<n){
-            holder+=k;
-        }
-        if(holder==n){
-            cout<<"YES"<<endl;
+        if (n >= k * k && (n % 2 == k % 2)) {
+            cout << "YES\n";
         }else{
-            cout<<"NO"<<endl;
+            cout << "NO\n";
         }
     }
 }
